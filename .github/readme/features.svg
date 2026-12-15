@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="306" viewBox="0 0 900 306">
+<style>
+text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#e8e8ea;font-size:13px} .m{fill:#8b8b93} .a{fill:#ff2d44} .b{font-weight:700}
+.p{animation:pop 12.0s infinite backwards;transform-box:fill-box;transform-origin:center}
+.f{animation:fade 12.0s infinite backwards}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}2%,88%{opacity:1;transform:none}92%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0}3%,88%{opacity:1}92%,100%{opacity:0}}
+</style>
+<rect x=".5" y=".5" width="899" height="305" rx="14" fill="#0d0d10" stroke="#26262c"/>
+<rect x="28" y="26" width="12" height="12" rx="2" fill="#ff2d44"/><text x="50" y="37" class="b" font-size="16">features</text><text x="144" y="37" class="m">mkdocs serve</text>
+<rect x="30" y="65" width="10" height="10" rx="2" fill="#ff2d44" class="p" style="animation-delay:0.40s"/>
+<text x="50" y="74" class="b f" style="animation-delay:0.50s" font-size="14">start</text>
+<text x="176" y="74" class="m f" style="animation-delay:0.60s">installation, your first door, import from BigDoors</text>
+<rect x="30" y="99" width="10" height="10" rx="2" fill="#ff2d44" class="p" style="animation-delay:0.75s"/>
+<text x="50" y="108" class="b f" style="animation-delay:0.85s" font-size="14">doors</text>
+<text x="176" y="108" class="m f" style="animation-delay:0.95s">the 13 door types, creating, editing, menus, movement</text>
+<rect x="30" y="133" width="10" height="10" rx="2" fill="#ff2d44" class="p" style="animation-delay:1.10s"/>
+<text x="50" y="142" class="b f" style="animation-delay:1.20s" font-size="14">access</text>
+<text x="176" y="142" class="m f" style="animation-delay:1.30s">privacy and roles, triggers, keys, door groups</text>
+<rect x="30" y="167" width="10" height="10" rx="2" fill="#ff2d44" class="p" style="animation-delay:1.45s"/>
+<text x="50" y="176" class="b f" style="animation-delay:1.55s" font-size="14">integrations</text>
+<text x="176" y="176" class="m f" style="animation-delay:1.65s">LuckPerms, WorldGuard, PlaceholderAPI, custom blocks, NPCs</text>
+<rect x="30" y="201" width="10" height="10" rx="2" fill="#ff2d44" class="p" style="animation-delay:1.80s"/>
+<text x="50" y="210" class="b f" style="animation-delay:1.90s" font-size="14">reference</text>
+<text x="176" y="210" class="m f" style="animation-delay:2.00s">commands, permissions, configuration, placeholders, storage</text>
+<rect x="30" y="235" width="10" height="10" rx="2" fill="#ff2d44" class="p" style="animation-delay:2.15s"/>
+<text x="50" y="244" class="b f" style="animation-delay:2.25s" font-size="14">developers</text>
+<text x="176" y="244" class="m f" style="animation-delay:2.35s">public API, events, extensions</text>
+<rect x="30" y="269" width="10" height="10" rx="2" fill="#ff2d44" class="p" style="animation-delay:2.50s"/>
+<text x="50" y="278" class="b f" style="animation-delay:2.60s" font-size="14">help</text>
+<text x="176" y="278" class="m f" style="animation-delay:2.70s">FAQ, troubleshooting, changelog, licence and privacy</text>
+</svg>
