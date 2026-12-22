@@ -136,7 +136,7 @@ normal blocks. Other plugins and your worlds are not touched. See
 
 ### Can I use Door+ on more than one server?
 
-Yes, on every Minecraft server that you own or administer, with no server limit and no IP lock. You may not share
+Yes, on every Minecraft server that you own and control, with no server limit and no IP lock. You may not share
 or redistribute the jar. See [Licence terms](licence-and-privacy.md#licence-terms-summary).
 
 ### What does Door+ send to bStats? Can I turn it off?

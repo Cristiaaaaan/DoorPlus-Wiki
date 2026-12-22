@@ -126,15 +126,16 @@ This turns bStats off for every plugin that uses it, not only Door+.
 
 ## Licence terms (summary)
 
-The full text is the end user licence agreement (EULA) included with Door+. In short:
+Door+ is sold under the BuiltByBit **Standard EULA**. The full text is on
+[BuiltByBit](https://builtbybit.com/help/users/buying/licenses) and prevails over this summary. In short:
 
 | Topic | Terms |
 |---|---|
-| What you get | A non-exclusive, non-transferable licence to install and run Door+ on Minecraft servers that you own or administer |
-| Not allowed | Redistributing, reselling, sharing, sublicensing or uploading the plugin (or a modified version), free or paid; removing or changing the buyer identification written by the marketplace |
-| Allowed changes | Configuration and language files, for your own servers. Decompiling or modifying the code only for personal use on your own servers, never for distribution |
+| What you get | A personal, non-transferable licence to use Door+ on every Minecraft server that you own and control, commercial servers included |
+| Not allowed | Redistributing, reselling, sharing, sublicensing or uploading the plugin (or a modified version), free or paid; removing the purchase check or the buyer identification written by the marketplace |
+| Allowed changes | Configuration files can be changed and shared. The code can be decompiled and modified only for your own needs, never for distribution |
 | Public API | The `DoorPlus-API` artifact is under the MIT licence, not under the EULA |
 | Purchase verification | Described on this page; the plugin never alters or damages the server or its worlds |
-| Updates and support | At the author's discretion, through the marketplace page |
-| Warranty | None: the plugin is provided "as is" |
-| Termination | Any breach ends the licence; the plugin must then be removed from every server |
+| Support | You are entitled to a working copy, as described at the time of purchase. Requests to get it working made in the first 30 days are answered within 5 days and solved without undue delay, or refunded. Ask on the [support Discord](https://discord.gg/NwpFwSxBVj) or by BuiltByBit message |
+| Updates | New features and support for newer Minecraft versions are not guaranteed |
+| Termination | Only with a refund, or after a violation of the EULA serious enough for a BuiltByBit ban |
