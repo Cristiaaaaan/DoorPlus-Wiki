@@ -80,6 +80,6 @@ This wiki explains how to install Door+, build every door type, control access a
 
 ## Support
 
-- Discord: <https://discord.gg/bHVeABaWF>
+- Discord: <https://discord.gg/NwpFwSxBVj>
 - Before asking, run `/dp admin version` and include its output: it shows the Door+ version, the animation
   engine and the active integrations.

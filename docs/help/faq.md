@@ -123,9 +123,9 @@ Yes, with `/dp admin reload`, which reloads `config.yml` and the language files.
 
 ### Does Door+ need an internet connection?
 
-Yes, to verify your purchase: at start-up and every 12 hours it asks BuiltByBit or Voxel Shop (the marketplace you
-bought from) whether your download is licensed. If the marketplace cannot be reached, Door+ keeps working for
-**7 days**. It disables itself only if the marketplace refuses the purchase or stays unreachable for 7 days. See
+Yes, to verify your purchase: at start-up and every 12 hours it asks BuiltByBit whether your download is licensed.
+If BuiltByBit cannot be reached, Door+ keeps working for **7 days**. It disables itself only if BuiltByBit refuses
+the purchase or stays unreachable for 7 days. See
 [Licence, verification and privacy](licence-and-privacy.md).
 
 ### What happens to my world if Door+ disables itself?

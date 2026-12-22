@@ -31,7 +31,7 @@ SQLite is the right choice for a single server. Use MySQL or MariaDB if you alre
 | `storage.mysql.database` | `doorplus` | | Database name. It must already exist. |
 | `storage.mysql.username` | `doorplus` | | Database user. |
 | `storage.mysql.password` | `''` | | Password of the user. |
-| `storage.mysql.properties` | `'useSSL=false'` | | Extra connection options, `key=value` pairs joined with `&`. |
+| `storage.mysql.properties` | `'useSSL=false&allowPublicKeyRetrieval=true'` | | Extra connection options, `key=value` pairs joined with `&`. |
 | `storage.pool.max-size` | `4` | `1` to `64` | Maximum open connections (MySQL/MariaDB). SQLite always uses one. |
 | `storage.pool.connection-timeout-ms` | `10000` | `250` to `600000` | How long to wait for a connection, in milliseconds. |
 
@@ -73,7 +73,7 @@ Because SQLite runs in WAL mode, you may also see `doorplus.db-wal` and `doorplu
         database: doorplus
         username: doorplus
         password: 'choose-a-password'
-        properties: 'useSSL=false'
+        properties: 'useSSL=false&allowPublicKeyRetrieval=true'
       pool:
         max-size: 4
         connection-timeout-ms: 10000
@@ -84,6 +84,7 @@ Because SQLite runs in WAL mode, you may also see `doorplus.db-wal` and `doorplu
 
 - `type: mysql` connects with the MySQL driver, `type: mariadb` with the MariaDB driver. Use the one that matches your server.
 - Tables are created with the InnoDB engine and the `utf8mb4` character set.
+- `allowPublicKeyRetrieval=true` lets the driver log in to MySQL 8 and newer, whose default login method needs it when the connection is not encrypted. Without it the console shows `Public Key Retrieval is not allowed`.
 - If your database requires SSL, change `properties`, for example `'useSSL=true&requireSSL=true'`. The accepted options depend on the driver.
 
 !!! note "Drivers"

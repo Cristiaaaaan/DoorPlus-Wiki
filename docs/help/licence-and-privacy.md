@@ -5,23 +5,21 @@ what happens if the check fails, the anonymous statistics it collects, and a sum
 
 ## Where Door+ is sold
 
-Door+ is sold only on **BuiltByBit** and **Voxel Shop**. When you download the jar, the marketplace writes a
-download identifier (and your buyer name) into it. Door+ uses that identifier to check the purchase with the same
-marketplace. There is no Door+ licence server, no account to create, no IP lock and no limit on the number of your
-own servers.
+Door+ is sold only on **BuiltByBit**. When you download the jar, BuiltByBit writes a download identifier (and your
+buyer name) into it. Door+ uses that identifier to check the purchase with BuiltByBit. There is no Door+ licence
+server, no account to create, no IP lock and no limit on the number of your own servers.
 
 ## How the purchase check works
 
-1. **At start-up**, Door+ checks that the jar contains a BuiltByBit or Voxel Shop download identifier. If it does
-   not (the jar was not downloaded from a marketplace, or was rebuilt), Door+ disables itself immediately and logs:
+1. **At start-up**, Door+ checks that the jar contains a BuiltByBit download identifier. If it does not (the jar
+   was not downloaded from BuiltByBit, or was rebuilt), Door+ disables itself immediately and logs:
 
     ```
-    This copy of Door+ was not downloaded from BuiltByBit or Voxel Shop. Door+ only runs from a purchased download; disabling.
+    This copy of Door+ was not downloaded from BuiltByBit. Door+ only runs from a purchased download; disabling.
     ```
 
-2. If the jar contains your buyer name, the console shows `Licensed to <name> (<id>) via BuiltByBit` (or
-   `via Voxel Shop`) followed by the resource and download ids. `/dp admin version` shows the same line as
-   **Licensed to:**.
+2. If the jar contains your buyer name, the console shows `Licensed to <name> (<id>) via BuiltByBit` followed by the
+   resource and download ids. `/dp admin version` shows the same line as **Licensed to:**.
 3. About one second after start-up, and then **every 12 hours**, Door+ asks the marketplace licence API whether the
    download is still licensed. The request runs in the background and never slows down the server.
 4. Door+ acts on the answer:
@@ -40,7 +38,6 @@ marketplace's side or on your network never does.
 | Marketplace | Request | Data sent |
 |---|---|---|
 | BuiltByBit | `GET https://api.builtbybit.com/v2/resources/embed/latest` | The download nonce written into your jar, Door+'s own API token, and a `User-Agent` of `DoorPlus/<version>` |
-| Voxel Shop | `POST https://api.voxel.shop/v1/verifyPurchase` | The licence key and resource id written into your jar, and a `User-Agent` of `DoorPlus/<version>` |
 
 Nothing about your server, worlds, players or configuration is sent. As with any internet request, the marketplace
 sees the IP address of your server.
@@ -64,8 +61,7 @@ The state of the grace period is saved in `plugins/DoorPlus/.license`, signed fo
 taken from another server, or edited by hand, is ignored.
 
 !!! tip
-    If your host blocks outgoing connections, allow HTTPS to `api.builtbybit.com` (BuiltByBit purchases) or
-    `api.voxel.shop` (Voxel Shop purchases).
+    If your host blocks outgoing connections, allow HTTPS to `api.builtbybit.com`.
 
 ## If the purchase is refused
 
@@ -89,12 +85,12 @@ After that, `/dp` commands answer **Door+ is disabled. Details are in the server
 ### If Door+ was disabled by mistake
 
 1. Read the console line that explains why (one of the messages above).
-2. "not downloaded from BuiltByBit or Voxel Shop": download the jar again from your purchases page on the
-   marketplace and use it as it is. Do not rename the classes, repack or re-sign the jar.
+2. "not downloaded from BuiltByBit": download the jar again from your BuiltByBit purchases page and use it as it is.
+   Do not rename the classes, repack or re-sign the jar.
 3. "could not be verified for 7 days": check that the server can reach the marketplace address listed in the tip
    above, then restart the server. The check runs again at start-up.
 4. "has no usage rights": the marketplace considers the purchase refunded or revoked. Contact the author through
-   the marketplace page or the [support Discord](https://discord.gg/bHVeABaWF) with your marketplace username and
+   the marketplace page or the [support Discord](https://discord.gg/NwpFwSxBVj) with your marketplace username and
    the console log. Do not share your jar with anybody: a shared download can be revoked.
 
 ## Obfuscation

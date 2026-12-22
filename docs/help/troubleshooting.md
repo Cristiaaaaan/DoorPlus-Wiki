@@ -16,7 +16,7 @@ the first Door+ error after `Enabling DoorPlus`.
 
 | Console line | Cause | Fix |
 |---|---|---|
-| `This copy of Door+ was not downloaded from BuiltByBit or Voxel Shop. ...` | The jar is not an original marketplace download | Download the jar again from your purchases page. See [Licence, verification and privacy](licence-and-privacy.md#if-door-was-disabled-by-mistake) |
+| `This copy of Door+ was not downloaded from BuiltByBit. ...` | The jar is not an original BuiltByBit download | Download the jar again from your purchases page. See [Licence, verification and privacy](licence-and-privacy.md#if-door-was-disabled-by-mistake) |
 | `The marketplace reports that this download of Door+ has no usage rights ...` | The marketplace refused the purchase | See [If Door+ was disabled by mistake](licence-and-privacy.md#if-door-was-disabled-by-mistake) |
 | `The purchase of Door+ could not be verified for 7 days (marketplace unreachable) ...` | The server could not reach the marketplace for 7 days | Allow outgoing HTTPS to the marketplace, then restart |
 | `Cannot load config.yml or the language files; disabling Door+` | `config.yml` is not valid YAML (wrong indentation, a tab, a missing quote), or the `plugins/DoorPlus/lang/` folder cannot be written | Fix the line named in the error below that message, or rename `config.yml` so that Door+ creates a fresh copy, then restart |
@@ -178,7 +178,7 @@ See [Placeholders](../reference/placeholders.md).
 
 ## Collecting information for a bug report
 
-Send all of the following on the [support Discord](https://discord.gg/bHVeABaWF):
+Send all of the following on the [support Discord](https://discord.gg/NwpFwSxBVj):
 
 1. Run `/dp admin version` and copy every line: plugin, API and server versions, storage, animation engine,
    integrations, hooks and providers, numbers of doors, triggers and groups.

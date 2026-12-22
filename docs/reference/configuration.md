@@ -59,7 +59,7 @@ Needs a **restart**. Full setup guide on the [Storage](storage.md) page.
 | `storage.mysql.database` | text | `doorplus` | | Database (schema) name. |
 | `storage.mysql.username` | text | `doorplus` | | Login user. |
 | `storage.mysql.password` | text | `''` | | Login password. |
-| `storage.mysql.properties` | text | `'useSSL=false'` | | Extra JDBC connection options, `key=value` joined with `&`. |
+| `storage.mysql.properties` | text | `'useSSL=false&allowPublicKeyRetrieval=true'` | | Extra JDBC connection options, `key=value` joined with `&`. |
 | `storage.pool.max-size` | number | `4` | `1` to `64` | Maximum open connections (MySQL/MariaDB only; SQLite always uses 1). |
 | `storage.pool.connection-timeout-ms` | number | `10000` | `250` to `600000` | How long to wait for a connection, in milliseconds. |
 

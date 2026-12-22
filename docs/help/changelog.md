@@ -30,7 +30,7 @@ First release (API 1.0.0).
 - [PlaceholderAPI](../integrations/placeholderapi.md) expansion, [WorldGuard](../integrations/worldguard.md) hook,
   public [API](../developers/api.md) on JitPack.
 - [Import from BigDoors](../getting-started/bigdoors-import.md) v1.
-- Sold on BuiltByBit and Voxel Shop: release builds verify the purchase with the marketplace (7-day grace
+- Sold on BuiltByBit: release builds verify the purchase with the marketplace (7-day grace
   period when it cannot be reached) and are obfuscated; the public API stays readable
   ([Licence, verification and privacy](licence-and-privacy.md)).
 - Anonymous usage statistics on bStats (can be turned off in `plugins/bStats/config.yml`).
