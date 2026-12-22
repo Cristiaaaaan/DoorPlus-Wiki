@@ -2701,7 +2701,7 @@
 </tr>
 <tr>
 <td><code>storage.mysql.properties</code></td>
-<td><code>'useSSL=false'</code></td>
+<td><code>'useSSL=false&amp;allowPublicKeyRetrieval=true'</code></td>
 <td></td>
 <td>Extra connection options, <code>key=value</code> pairs joined with <code>&amp;</code>.</td>
 </tr>
@@ -2753,7 +2753,7 @@
 <a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">    </span><span class="nt">database</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">doorplus</span>
 <a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">    </span><span class="nt">username</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">doorplus</span>
 <a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">    </span><span class="nt">password</span><span class="p">:</span><span class="w"> </span><span class="s">'choose-a-password'</span>
-<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="w">    </span><span class="nt">properties</span><span class="p">:</span><span class="w"> </span><span class="s">'useSSL=false'</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="w">    </span><span class="nt">properties</span><span class="p">:</span><span class="w"> </span><span class="s">'useSSL=false&amp;allowPublicKeyRetrieval=true'</span>
 <a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="w">  </span><span class="nt">pool</span><span class="p">:</span>
 <a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="w">    </span><span class="nt">max-size</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">4</span>
 <a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="w">    </span><span class="nt">connection-timeout-ms</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">10000</span>
@@ -2769,6 +2769,7 @@
 <p><code>type: mysql</code> connects with the MySQL driver, <code>type: mariadb</code> with the MariaDB driver. Use the one that matches your server.</p>
 </li>
 <li>Tables are created with the InnoDB engine and the <code>utf8mb4</code> character set.</li>
+<li><code>allowPublicKeyRetrieval=true</code> lets the driver log in to MySQL 8 and newer, whose default login method needs it when the connection is not encrypted. Without it the console shows <code>Public Key Retrieval is not allowed</code>.</li>
 <li>If your database requires SSL, change <code>properties</code>, for example <code>'useSSL=true&amp;requireSSL=true'</code>. The accepted options depend on the driver.</li>
 </ol>
 <div class="admonition note">

@@ -3106,7 +3106,7 @@ custom furniture, NPCs or just by walking up to them, and owners decide who may 
 </table>
 <h2 id="index-support">Support<a class="headerlink" href="#index-support" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Discord: <a href="https://discord.gg/bHVeABaWF">https://discord.gg/bHVeABaWF</a></li>
+<li>Discord: <a href="https://discord.gg/NwpFwSxBVj">https://discord.gg/NwpFwSxBVj</a></li>
 <li>Before asking, run <code>/dp admin version</code> and include its output: it shows the Door+ version, the animation
   engine and the active integrations.</li>
 </ul></section>
@@ -11709,7 +11709,7 @@ owner and the doors of a group.</p>
 <tr>
 <td><code>storage.mysql.properties</code></td>
 <td>text</td>
-<td><code>'useSSL=false'</code></td>
+<td><code>'useSSL=false&amp;allowPublicKeyRetrieval=true'</code></td>
 <td></td>
 <td>Extra JDBC connection options, <code>key=value</code> joined with <code>&amp;</code>.</td>
 </tr>
@@ -12734,7 +12734,7 @@ owner and the doors of a group.</p>
 </tr>
 <tr>
 <td><code>storage.mysql.properties</code></td>
-<td><code>'useSSL=false'</code></td>
+<td><code>'useSSL=false&amp;allowPublicKeyRetrieval=true'</code></td>
 <td></td>
 <td>Extra connection options, <code>key=value</code> pairs joined with <code>&amp;</code>.</td>
 </tr>
@@ -12786,7 +12786,7 @@ owner and the doors of a group.</p>
 <a id="__codelineno-1-8" name="__codelineno-1-8" href="#reference-storage-__codelineno-1-8"></a><span class="w">    </span><span class="nt">database</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">doorplus</span>
 <a id="__codelineno-1-9" name="__codelineno-1-9" href="#reference-storage-__codelineno-1-9"></a><span class="w">    </span><span class="nt">username</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">doorplus</span>
 <a id="__codelineno-1-10" name="__codelineno-1-10" href="#reference-storage-__codelineno-1-10"></a><span class="w">    </span><span class="nt">password</span><span class="p">:</span><span class="w"> </span><span class="s">'choose-a-password'</span>
-<a id="__codelineno-1-11" name="__codelineno-1-11" href="#reference-storage-__codelineno-1-11"></a><span class="w">    </span><span class="nt">properties</span><span class="p">:</span><span class="w"> </span><span class="s">'useSSL=false'</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#reference-storage-__codelineno-1-11"></a><span class="w">    </span><span class="nt">properties</span><span class="p">:</span><span class="w"> </span><span class="s">'useSSL=false&amp;allowPublicKeyRetrieval=true'</span>
 <a id="__codelineno-1-12" name="__codelineno-1-12" href="#reference-storage-__codelineno-1-12"></a><span class="w">  </span><span class="nt">pool</span><span class="p">:</span>
 <a id="__codelineno-1-13" name="__codelineno-1-13" href="#reference-storage-__codelineno-1-13"></a><span class="w">    </span><span class="nt">max-size</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">4</span>
 <a id="__codelineno-1-14" name="__codelineno-1-14" href="#reference-storage-__codelineno-1-14"></a><span class="w">    </span><span class="nt">connection-timeout-ms</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">10000</span>
@@ -12802,6 +12802,7 @@ owner and the doors of a group.</p>
 <p><code>type: mysql</code> connects with the MySQL driver, <code>type: mariadb</code> with the MariaDB driver. Use the one that matches your server.</p>
 </li>
 <li>Tables are created with the InnoDB engine and the <code>utf8mb4</code> character set.</li>
+<li><code>allowPublicKeyRetrieval=true</code> lets the driver log in to MySQL 8 and newer, whose default login method needs it when the connection is not encrypted. Without it the console shows <code>Public Key Retrieval is not allowed</code>.</li>
 <li>If your database requires SSL, change <code>properties</code>, for example <code>'useSSL=true&amp;requireSSL=true'</code>. The accepted options depend on the driver.</li>
 </ol>
 <div class="admonition note">
@@ -15996,9 +15997,9 @@ each player sees messages in their client language when a matching file exists. 
 <code>integrations</code> sections need a restart. See <a href="#reference-configuration">Configuration</a>.</p>
 <h2 id="help-faq-licence-and-privacy">Licence and privacy<a class="headerlink" href="#help-faq-licence-and-privacy" title="Permanent link">&para;</a></h2>
 <h3 id="help-faq-does-door-need-an-internet-connection">Does Door+ need an internet connection?<a class="headerlink" href="#help-faq-does-door-need-an-internet-connection" title="Permanent link">&para;</a></h3>
-<p>Yes, to verify your purchase: at start-up and every 12 hours it asks BuiltByBit or Voxel Shop (the marketplace you
-bought from) whether your download is licensed. If the marketplace cannot be reached, Door+ keeps working for
-<strong>7 days</strong>. It disables itself only if the marketplace refuses the purchase or stays unreachable for 7 days. See
+<p>Yes, to verify your purchase: at start-up and every 12 hours it asks BuiltByBit whether your download is licensed.
+If BuiltByBit cannot be reached, Door+ keeps working for <strong>7 days</strong>. It disables itself only if BuiltByBit refuses
+the purchase or stays unreachable for 7 days. See
 <a href="#help-licence-and-privacy">Licence, verification and privacy</a>.</p>
 <h3 id="help-faq-what-happens-to-my-world-if-door-disables-itself">What happens to my world if Door+ disables itself?<a class="headerlink" href="#help-faq-what-happens-to-my-world-if-door-disables-itself" title="Permanent link">&para;</a></h3>
 <p>Nothing bad. Only Door+ stops: running animations are finished instantly and every door stays in the world as
@@ -16036,8 +16037,8 @@ the first Door+ error after <code>Enabling DoorPlus</code>.</p>
 </thead>
 <tbody>
 <tr>
-<td><code>This copy of Door+ was not downloaded from BuiltByBit or Voxel Shop. ...</code></td>
-<td>The jar is not an original marketplace download</td>
+<td><code>This copy of Door+ was not downloaded from BuiltByBit. ...</code></td>
+<td>The jar is not an original BuiltByBit download</td>
 <td>Download the jar again from your purchases page. See <a href="#help-licence-and-privacy-if-door-was-disabled-by-mistake">Licence, verification and privacy</a></td>
 </tr>
 <tr>
@@ -16407,7 +16408,7 @@ completed then.</p>
 </ol>
 <p>See <a href="#reference-placeholders">Placeholders</a>.</p>
 <h2 id="help-troubleshooting-collecting-information-for-a-bug-report">Collecting information for a bug report<a class="headerlink" href="#help-troubleshooting-collecting-information-for-a-bug-report" title="Permanent link">&para;</a></h2>
-<p>Send all of the following on the <a href="https://discord.gg/bHVeABaWF">support Discord</a>:</p>
+<p>Send all of the following on the <a href="https://discord.gg/NwpFwSxBVj">support Discord</a>:</p>
 <ol>
 <li>Run <code>/dp admin version</code> and copy every line: plugin, API and server versions, storage, animation engine,
    integrations, hooks and providers, numbers of doors, triggers and groups.</li>
@@ -16424,22 +16425,20 @@ completed then.</p>
 <p>This page is for server owners. It explains how Door+ verifies your purchase, what it sends over the internet,
 what happens if the check fails, the anonymous statistics it collects, and a summary of the licence terms.</p>
 <h2 id="help-licence-and-privacy-where-door-is-sold">Where Door+ is sold<a class="headerlink" href="#help-licence-and-privacy-where-door-is-sold" title="Permanent link">&para;</a></h2>
-<p>Door+ is sold only on <strong>BuiltByBit</strong> and <strong>Voxel Shop</strong>. When you download the jar, the marketplace writes a
-download identifier (and your buyer name) into it. Door+ uses that identifier to check the purchase with the same
-marketplace. There is no Door+ licence server, no account to create, no IP lock and no limit on the number of your
-own servers.</p>
+<p>Door+ is sold only on <strong>BuiltByBit</strong>. When you download the jar, BuiltByBit writes a download identifier (and your
+buyer name) into it. Door+ uses that identifier to check the purchase with BuiltByBit. There is no Door+ licence
+server, no account to create, no IP lock and no limit on the number of your own servers.</p>
 <h2 id="help-licence-and-privacy-how-the-purchase-check-works">How the purchase check works<a class="headerlink" href="#help-licence-and-privacy-how-the-purchase-check-works" title="Permanent link">&para;</a></h2>
 <ol>
 <li>
-<p><strong>At start-up</strong>, Door+ checks that the jar contains a BuiltByBit or Voxel Shop download identifier. If it does
-   not (the jar was not downloaded from a marketplace, or was rebuilt), Door+ disables itself immediately and logs:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#help-licence-and-privacy-__codelineno-0-1"></a>This copy of Door+ was not downloaded from BuiltByBit or Voxel Shop. Door+ only runs from a purchased download; disabling.
+<p><strong>At start-up</strong>, Door+ checks that the jar contains a BuiltByBit download identifier. If it does not (the jar
+   was not downloaded from BuiltByBit, or was rebuilt), Door+ disables itself immediately and logs:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#help-licence-and-privacy-__codelineno-0-1"></a>This copy of Door+ was not downloaded from BuiltByBit. Door+ only runs from a purchased download; disabling.
 </code></pre></div>
 </li>
 <li>
-<p>If the jar contains your buyer name, the console shows <code>Licensed to &lt;name&gt; (&lt;id&gt;) via BuiltByBit</code> (or
-   <code>via Voxel Shop</code>) followed by the resource and download ids. <code>/dp admin version</code> shows the same line as
-   <strong>Licensed to:</strong>.</p>
+<p>If the jar contains your buyer name, the console shows <code>Licensed to &lt;name&gt; (&lt;id&gt;) via BuiltByBit</code> followed by the
+   resource and download ids. <code>/dp admin version</code> shows the same line as <strong>Licensed to:</strong>.</p>
 </li>
 <li>About one second after start-up, and then <strong>every 12 hours</strong>, Door+ asks the marketplace licence API whether the
    download is still licensed. The request runs in the background and never slows down the server.</li>
@@ -16484,11 +16483,6 @@ marketplace's side or on your network never does.</p>
 <td><code>GET https://api.builtbybit.com/v2/resources/embed/latest</code></td>
 <td>The download nonce written into your jar, Door+'s own API token, and a <code>User-Agent</code> of <code>DoorPlus/&lt;version&gt;</code></td>
 </tr>
-<tr>
-<td>Voxel Shop</td>
-<td><code>POST https://api.voxel.shop/v1/verifyPurchase</code></td>
-<td>The licence key and resource id written into your jar, and a <code>User-Agent</code> of <code>DoorPlus/&lt;version&gt;</code></td>
-</tr>
 </tbody>
 </table>
 <p>Nothing about your server, worlds, players or configuration is sent. As with any internet request, the marketplace
@@ -16505,8 +16499,7 @@ check resets the count. If the 7 days pass with no successful check, Door+ logs 
 taken from another server, or edited by hand, is ignored.</p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
-<p>If your host blocks outgoing connections, allow HTTPS to <code>api.builtbybit.com</code> (BuiltByBit purchases) or
-<code>api.voxel.shop</code> (Voxel Shop purchases).</p>
+<p>If your host blocks outgoing connections, allow HTTPS to <code>api.builtbybit.com</code>.</p>
 </div>
 <h2 id="help-licence-and-privacy-if-the-purchase-is-refused">If the purchase is refused<a class="headerlink" href="#help-licence-and-privacy-if-the-purchase-is-refused" title="Permanent link">&para;</a></h2>
 <p>When the marketplace reports that the download has no usage rights, Door+ logs:</p>
@@ -16525,12 +16518,12 @@ taken from another server, or edited by hand, is ignored.</p>
 <h3 id="help-licence-and-privacy-if-door-was-disabled-by-mistake">If Door+ was disabled by mistake<a class="headerlink" href="#help-licence-and-privacy-if-door-was-disabled-by-mistake" title="Permanent link">&para;</a></h3>
 <ol>
 <li>Read the console line that explains why (one of the messages above).</li>
-<li>"not downloaded from BuiltByBit or Voxel Shop": download the jar again from your purchases page on the
-   marketplace and use it as it is. Do not rename the classes, repack or re-sign the jar.</li>
+<li>"not downloaded from BuiltByBit": download the jar again from your BuiltByBit purchases page and use it as it is.
+   Do not rename the classes, repack or re-sign the jar.</li>
 <li>"could not be verified for 7 days": check that the server can reach the marketplace address listed in the tip
    above, then restart the server. The check runs again at start-up.</li>
 <li>"has no usage rights": the marketplace considers the purchase refunded or revoked. Contact the author through
-   the marketplace page or the <a href="https://discord.gg/bHVeABaWF">support Discord</a> with your marketplace username and
+   the marketplace page or the <a href="https://discord.gg/NwpFwSxBVj">support Discord</a> with your marketplace username and
    the console log. Do not share your jar with anybody: a shared download can be revoked.</li>
 </ol>
 <h2 id="help-licence-and-privacy-obfuscation">Obfuscation<a class="headerlink" href="#help-licence-and-privacy-obfuscation" title="Permanent link">&para;</a></h2>
@@ -16655,7 +16648,7 @@ to update.</p>
 <li><a href="#integrations-placeholderapi">PlaceholderAPI</a> expansion, <a href="#integrations-worldguard">WorldGuard</a> hook,
   public <a href="#developers-api">API</a> on JitPack.</li>
 <li><a href="#getting-started-bigdoors-import">Import from BigDoors</a> v1.</li>
-<li>Sold on BuiltByBit and Voxel Shop: release builds verify the purchase with the marketplace (7-day grace
+<li>Sold on BuiltByBit: release builds verify the purchase with the marketplace (7-day grace
   period when it cannot be reached) and are obfuscated; the public API stays readable
   (<a href="#help-licence-and-privacy">Licence, verification and privacy</a>).</li>
 <li>Anonymous usage statistics on bStats (can be turned off in <code>plugins/bStats/config.yml</code>).</li>

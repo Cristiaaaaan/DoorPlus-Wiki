@@ -2600,22 +2600,20 @@
 <p>This page is for server owners. It explains how Door+ verifies your purchase, what it sends over the internet,
 what happens if the check fails, the anonymous statistics it collects, and a summary of the licence terms.</p>
 <h2 id="where-door-is-sold">Where Door+ is sold<a class="headerlink" href="#where-door-is-sold" title="Permanent link">&para;</a></h2>
-<p>Door+ is sold only on <strong>BuiltByBit</strong> and <strong>Voxel Shop</strong>. When you download the jar, the marketplace writes a
-download identifier (and your buyer name) into it. Door+ uses that identifier to check the purchase with the same
-marketplace. There is no Door+ licence server, no account to create, no IP lock and no limit on the number of your
-own servers.</p>
+<p>Door+ is sold only on <strong>BuiltByBit</strong>. When you download the jar, BuiltByBit writes a download identifier (and your
+buyer name) into it. Door+ uses that identifier to check the purchase with BuiltByBit. There is no Door+ licence
+server, no account to create, no IP lock and no limit on the number of your own servers.</p>
 <h2 id="how-the-purchase-check-works">How the purchase check works<a class="headerlink" href="#how-the-purchase-check-works" title="Permanent link">&para;</a></h2>
 <ol>
 <li>
-<p><strong>At start-up</strong>, Door+ checks that the jar contains a BuiltByBit or Voxel Shop download identifier. If it does
-   not (the jar was not downloaded from a marketplace, or was rebuilt), Door+ disables itself immediately and logs:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>This copy of Door+ was not downloaded from BuiltByBit or Voxel Shop. Door+ only runs from a purchased download; disabling.
+<p><strong>At start-up</strong>, Door+ checks that the jar contains a BuiltByBit download identifier. If it does not (the jar
+   was not downloaded from BuiltByBit, or was rebuilt), Door+ disables itself immediately and logs:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>This copy of Door+ was not downloaded from BuiltByBit. Door+ only runs from a purchased download; disabling.
 </code></pre></div>
 </li>
 <li>
-<p>If the jar contains your buyer name, the console shows <code>Licensed to &lt;name&gt; (&lt;id&gt;) via BuiltByBit</code> (or
-   <code>via Voxel Shop</code>) followed by the resource and download ids. <code>/dp admin version</code> shows the same line as
-   <strong>Licensed to:</strong>.</p>
+<p>If the jar contains your buyer name, the console shows <code>Licensed to &lt;name&gt; (&lt;id&gt;) via BuiltByBit</code> followed by the
+   resource and download ids. <code>/dp admin version</code> shows the same line as <strong>Licensed to:</strong>.</p>
 </li>
 <li>About one second after start-up, and then <strong>every 12 hours</strong>, Door+ asks the marketplace licence API whether the
    download is still licensed. The request runs in the background and never slows down the server.</li>
@@ -2660,11 +2658,6 @@ marketplace's side or on your network never does.</p>
 <td><code>GET https://api.builtbybit.com/v2/resources/embed/latest</code></td>
 <td>The download nonce written into your jar, Door+'s own API token, and a <code>User-Agent</code> of <code>DoorPlus/&lt;version&gt;</code></td>
 </tr>
-<tr>
-<td>Voxel Shop</td>
-<td><code>POST https://api.voxel.shop/v1/verifyPurchase</code></td>
-<td>The licence key and resource id written into your jar, and a <code>User-Agent</code> of <code>DoorPlus/&lt;version&gt;</code></td>
-</tr>
 </tbody>
 </table>
 <p>Nothing about your server, worlds, players or configuration is sent. As with any internet request, the marketplace
@@ -2681,8 +2674,7 @@ check resets the count. If the 7 days pass with no successful check, Door+ logs 
 taken from another server, or edited by hand, is ignored.</p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
-<p>If your host blocks outgoing connections, allow HTTPS to <code>api.builtbybit.com</code> (BuiltByBit purchases) or
-<code>api.voxel.shop</code> (Voxel Shop purchases).</p>
+<p>If your host blocks outgoing connections, allow HTTPS to <code>api.builtbybit.com</code>.</p>
 </div>
 <h2 id="if-the-purchase-is-refused">If the purchase is refused<a class="headerlink" href="#if-the-purchase-is-refused" title="Permanent link">&para;</a></h2>
 <p>When the marketplace reports that the download has no usage rights, Door+ logs:</p>
@@ -2701,12 +2693,12 @@ taken from another server, or edited by hand, is ignored.</p>
 <h3 id="if-door-was-disabled-by-mistake">If Door+ was disabled by mistake<a class="headerlink" href="#if-door-was-disabled-by-mistake" title="Permanent link">&para;</a></h3>
 <ol>
 <li>Read the console line that explains why (one of the messages above).</li>
-<li>"not downloaded from BuiltByBit or Voxel Shop": download the jar again from your purchases page on the
-   marketplace and use it as it is. Do not rename the classes, repack or re-sign the jar.</li>
+<li>"not downloaded from BuiltByBit": download the jar again from your BuiltByBit purchases page and use it as it is.
+   Do not rename the classes, repack or re-sign the jar.</li>
 <li>"could not be verified for 7 days": check that the server can reach the marketplace address listed in the tip
    above, then restart the server. The check runs again at start-up.</li>
 <li>"has no usage rights": the marketplace considers the purchase refunded or revoked. Contact the author through
-   the marketplace page or the <a href="https://discord.gg/bHVeABaWF">support Discord</a> with your marketplace username and
+   the marketplace page or the <a href="https://discord.gg/NwpFwSxBVj">support Discord</a> with your marketplace username and
    the console log. Do not share your jar with anybody: a shared download can be revoked.</li>
 </ol>
 <h2 id="obfuscation">Obfuscation<a class="headerlink" href="#obfuscation" title="Permanent link">&para;</a></h2>
