@@ -1,9 +1,9 @@
-<img src=".github/readme/banner.svg" width="100%" alt="Door+ Wiki: documentation of Door+, big animated doors for Paper. MkDocs Material, GitHub Pages, PDF export.">
+<picture><img src=".github/readme/banner.svg" width="100%" alt="Door+ Wiki: documentation of Door+, big animated doors for Paper. MkDocs Material, GitHub Pages, PDF export."></picture>
 
 Source of the Door+ documentation, published at **https://cristiaaaaan.github.io/DoorPlus-Wiki/** from the
 `gh-pages` branch.
 
-<img src=".github/readme/features.svg" width="100%" alt="Sections: getting started, doors, access, integrations, reference, developers, help.">
+<picture><img src=".github/readme/features.svg" width="100%" alt="Sections: getting started, doors, access, integrations, reference, developers, help."></picture>
 
 ## Build
 
